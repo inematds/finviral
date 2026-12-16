@@ -1,0 +1,105 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "fTM9BgUNWhI",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "34 medidas de alta de tributos. O que chega ao seu bolso?",
+   "data": "2026-12-15",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "RUuH04h8G8Q",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "R$ 331 bi: dá para acabar com a extrema pobreza com o gasto atual?",
+   "data": "2026-12-15",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "tRzfQUAg4i4",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "A semana explicada: o corte encolheu para R$ 5,7 bi. E os juros?",
+   "data": "2026-12-14",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "jhtdfqfUK88",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "De R$ 17 bi a R$ 5,7 bi: o que acompanhar na próxima semana",
+   "data": "2026-12-14",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "i4BDdRDzWpg",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Mais de R$ 1,4 tri: o que Amorim mudaria na Previdência?",
+   "data": "2026-12-12",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "NXT3JC2_Wws",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Agro a US$ 176,6 bi e Bitcoin em queda: o placar da semana",
+   "data": "2026-12-12",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "JLXdiqA3mPE",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Agro a US$ 176,6 bi, Bitcoin em queda e a disputa pelo imposto na LCI",
+   "data": "2026-12-12",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "Amex3wWXh7U",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "IOF nas novas LCIs e LCAs: o que muda no seu bolso?",
+   "data": "2026-12-10",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "xZxxlHCEswM",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Bitcoin cai quase 68% do topo: o que acelerou o tombo?",
+   "data": "2026-12-09",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "bLXKKZb1oV0",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Pacote de R$ 100 bi: por que a Bolsa perdeu força?",
+   "data": "2026-12-08",
+   "canal": "",
+   "fonte": "auto"
+  }
+ ]
+}
