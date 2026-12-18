@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "ivdf6hCQm3o",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Por que estrangeiros tiraram quase R$ 15 bi da Bolsa em dezembro?",
+   "data": "2026-12-18",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "SivBgBNKqZs",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "IOF nas novas LCIs e LCAs: o que muda no seu bolso?",
    "data": "2026-12-10",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "xZxxlHCEswM",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Bitcoin cai quase 68% do topo: o que acelerou o tombo?",
-   "data": "2026-12-09",
    "canal": "",
    "fonte": "auto"
   }
