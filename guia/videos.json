@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "A4zju7tjUBg",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Quase R$ 15 bi saíram da Bolsa. O que pesou na semana?",
+   "data": "2026-12-20",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "ivdf6hCQm3o",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Agro a US$ 176,6 bi, Bitcoin em queda e a disputa pelo imposto na LCI",
    "data": "2026-12-12",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "Amex3wWXh7U",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "IOF nas novas LCIs e LCAs: o que muda no seu bolso?",
-   "data": "2026-12-10",
    "canal": "",
    "fonte": "auto"
   }
