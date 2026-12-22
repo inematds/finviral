@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "9tNNSwm5aSg",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "90% em imóveis: por que a dívida de Marco Luque quase não caiu?",
+   "data": "2026-12-22",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "cXWgpDjg6bw",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "De R$ 17 bi a R$ 5,7 bi: o que acompanhar na próxima semana",
    "data": "2026-12-14",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "i4BDdRDzWpg",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Mais de R$ 1,4 tri: o que Amorim mudaria na Previdência?",
-   "data": "2026-12-12",
    "canal": "",
    "fonte": "auto"
   }
