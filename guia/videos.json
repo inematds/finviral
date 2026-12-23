@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "9x0cyJwTPGg",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "8,9 milhões de jovens sem estudar nem trabalhar | Radar Financeiro",
+   "data": "2026-12-23",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "9tNNSwm5aSg",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -87,16 +97,6 @@
    "formato": "16:9",
    "idioma": "pt",
    "titulo": "A semana explicada: o corte encolheu para R$ 5,7 bi. E os juros?",
-   "data": "2026-12-14",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "jhtdfqfUK88",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "De R$ 17 bi a R$ 5,7 bi: o que acompanhar na próxima semana",
    "data": "2026-12-14",
    "canal": "",
    "fonte": "auto"
