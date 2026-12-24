@@ -3,13 +3,13 @@
  "videos": [
   {
    "id": "VtYSGsoSw7A",
-   "tipo": "exemplo",
+   "tipo": "explicativo",
    "formato": "16:9",
    "idioma": "pt",
    "titulo": "finviral: o que os influenciadores de finanças disseram, num vídeo só, com nome e fonte",
    "data": "2026-12-24",
    "canal": "",
-   "fonte": "auto"
+   "fonte": "manual"
   },
   {
    "id": "9x0cyJwTPGg",
@@ -98,6 +98,16 @@
    "idioma": "pt",
    "titulo": "R$ 331 bi: dá para acabar com a extrema pobreza com o gasto atual?",
    "data": "2026-12-15",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "tRzfQUAg4i4",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "A semana explicada: o corte encolheu para R$ 5,7 bi. E os juros?",
+   "data": "2026-12-14",
    "canal": "",
    "fonte": "auto"
   }
