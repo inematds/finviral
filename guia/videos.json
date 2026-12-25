@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "0KgEn4nwGo4",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Muitos canais de finanças para acompanhar? Veja os destaques num vídeo curto, com nome e fonte",
+   "data": "2026-12-25",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "VtYSGsoSw7A",
    "tipo": "explicativo",
    "formato": "16:9",
@@ -98,16 +108,6 @@
    "idioma": "pt",
    "titulo": "R$ 331 bi: dá para acabar com a extrema pobreza com o gasto atual?",
    "data": "2026-12-15",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "tRzfQUAg4i4",
-   "tipo": "exemplo",
-   "formato": "16:9",
-   "idioma": "pt",
-   "titulo": "A semana explicada: o corte encolheu para R$ 5,7 bi. E os juros?",
-   "data": "2026-12-14",
    "canal": "",
    "fonte": "auto"
   }
