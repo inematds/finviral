@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "sXfvdVWxMXE",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Bolsa no pior dezembro e dólar a R$ 7? A semana explicada",
+   "data": "2026-12-26",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "IJ0l0_l8-50",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -98,16 +108,6 @@
    "idioma": "pt",
    "titulo": "Dívida acima de R$ 11 trilhões: o que pesa no seu bolso?",
    "data": "2026-12-16",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "fTM9BgUNWhI",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "34 medidas de alta de tributos. O que chega ao seu bolso?",
-   "data": "2026-12-15",
    "canal": "",
    "fonte": "auto"
   }
