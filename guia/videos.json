@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "oId2SFZ70j0",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Bolsa cai 7,5% em dezembro: o que esperar de juros e dólar em 2027",
+   "data": "2026-12-27",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "iywLlvAphFo",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -98,16 +108,6 @@
    "idioma": "pt",
    "titulo": "Quase R$ 15 bi saíram da Bolsa. O que pesou na semana?",
    "data": "2026-12-20",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "ivdf6hCQm3o",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Por que estrangeiros tiraram quase R$ 15 bi da Bolsa em dezembro?",
-   "data": "2026-12-18",
    "canal": "",
    "fonte": "auto"
   }
