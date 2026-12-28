@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "1iy5qQ6B_8g",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Academia de R$ 4.500 por mês tem lista de espera: veja a conta",
+   "data": "2026-12-28",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "oId2SFZ70j0",
    "tipo": "exemplo",
    "formato": "16:9",
@@ -98,16 +108,6 @@
    "idioma": "pt",
    "titulo": "Quase R$ 15 bi saíram da Bolsa. O que observar na semana do Natal?",
    "data": "2026-12-21",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "A4zju7tjUBg",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Quase R$ 15 bi saíram da Bolsa. O que pesou na semana?",
-   "data": "2026-12-20",
    "canal": "",
    "fonte": "auto"
   }
